@@ -4,46 +4,42 @@
 With an increased wealth of public reports about world events in both news and social media, analysts who use reports to summarize trends for policymakers are challenged to absorb and reason over large swaths of reports in timely ways. To reduce this burden, there is an increased interest in knowledge management technologies to create explicitly structured representations of document data (e.g., [knowledge graphs](https://en.wikipedia.org/wiki/Knowledge_graph), [semantic web](https://en.wikipedia.org/wiki/Semantic_Web)); these allow data-driven inferences across documents, entities, objects, and properties nested within these structures. Beyond this, commonly curated and archived knowledge bases allow for interoperability across analysts and purposes. 
 
 ### Capability Gaps
-To realize effective, interoperable knowledge management, data these  As the IC/DoD continue to move to a more distributed, modernized digital environment for operations, they are adopting constructs that have accelerated software and platform development in the Tech sector. Namely, there is increasing adoption and reliance on permissive open-source dependencies in all aspects of the IC/DoD digital fabric (Client, Database, Data Services, Micro-Services/Workers, and Autonomy/AI). As such, the `software supply-chain`, of which open-source is a cornerstone, is now not just a issue of vendor selection and practice, but curation. The IC/DoD need technologies that 1) identify critical, essential open-source dependencies; 2) identify their risk posture; 3) provide decision-support for when to explore alternative (more austere) packages, or when to contribute to essential dependencies' 'trunk'.
+To realize effective, interoperable knowledge management, data needs be extracted from documents and lifted into an explicit ontology that gives the graph its structure. Extraction is non-trivial; while many well known programmatic (e.g., [nltk](https://www.nltk.org/)) and referential (e.g., [wordnet](https://wordnet.princeton.edu/)) utilities exist in wide usage, they require significant training and adaptation for use in specific domains, and for rapid deployment in document processing pipelines. Without effective, easy to deploy programmatic extraction capabilities, document ingest requires highly manual annotation or reliance on crowd-sourced labeling.
 
 ## Objective
 
-2022 ARLIS RISC interns will develop a proof-of-concept demonstration illustrating how software dependency auditing might result in aggregated, prioritized reports summarizing key risk  indicators of packages used across projects in larger product portfolios. This work informs how the IC/DoD might make tactical and strategic decisions on addressing open-source vulnerabilities with maximum impact on larger product portfolio's security posture. In turn, this provides a proof-of-concept for a class of technologies that allow the IC/DoD to balance ROI and security as they tactically consider how best to invest resources in the US National Software 'Supply Chain'.
+2022 ARLIS RISC interns will develop a series of Python libraries for extracting essential information from news reports about events that will bootstrap larger endeavors for creating knowledge graphs. These multi-purpose libraries will utilize existing, open-source utilities, adapting them to extract information critical for indexing and lifting document data into larger ontologies. Examples include: extracting named organizations in ways that support authoritative indexing, sentiment-analysis like methods for establishing the severity of incidents, syntactical parsing for understand passive/active relationships (e.g., who did what to whom); and other specialized libraries specific to use cases. 
 
 ## Approach
 
-2022 ARLIS RISC Students will work with existing open-source libraries in-step with library developers at In-Q-Tel Labs. The core dependency of this project is IQTLabs' [open-source nutrition label project](https://github.com/IQTLabs/OSSNutritionLabelPrototypes). ARLIS RISC Interns will:
+2022 ARLIS RISC Students will work with existing open-source libraries to develop modular, and highly customizable extraction libraries. We will use a growing corpus of news reports characterizing AI Incidents across the globe (see [AIID](https://incidentdatabase.ai/?lang=en)). Given the variety of different classes of AI Incidents and the timeliness of the topic for global policy, this will serve as our driving use-cases. All libraries will be tested within an existing NLP extraction pipeline, allowing for evaluation of libraries, as well as a method for testing their ease of deployment in similar pipelines developed using open-source capabilities. ARLIS RISC Interns will:
 
-- modify the function of this application such that it aggregates information about open-source package dependency trees and security concerns across a range of products embedded in a larger of projects
-- Interns use other ARLIS projects as an illustrative use-case
-- work closely with sponsors and IQTLabs for instrumental and objective guidance.
-
-The output of this project will provide a different level of inference for IC/DoD decision-makers as to how they can maximize ROI for investment in open-source projects given their footprint in a given mission set. Interns use other ARLIS projects as an illustrative use-case. 
+- Utilize open-source utilities 
+- Existing data available open source related to Artificial Intelligence Incidents 
+- Test the accuracy, reliability, and deployability of libraries within existing NLP pipelines
 
 ### Assumptions:
 
-1. 2022 ARLIS RISC interns will use existing prototype source code developed by IQTLabs found [here](https://github.com/IQTLabs/OSSNutritionLabelPrototypes). Additional documentation found at their [website](https://www.iqt.org/open-source-software-nutrition-labels-scaling-up-with-anaconda-python/)
-2. 2022 ARLIS RISC interns will work directly with IQTLabs developers to frame objectives and receive instrumental support
-3. 2022 ARLIS RISC will start prototyping using existing ARLIS open-code bases for larger system builds (Flagon, Superset)
-4. ...
+1. 2022 ARLIS RISC interns will use existing utilities (e.g., [nltk](https://www.nltk.org/), [wordnet](https://wordnet.princeton.edu/))
+1. 2022 ARLIS RISC interns will work directly with AIID leadership to understand needs for knowledge management in the AI Incident Use-Case
+1. 2022 ARLIS RISC interns will have direct access to the AIID data through [public repositories](https://github.com/responsible-ai-collaborative/aiid) 
+1. 2022 ARLIS RISC interns will have access to [existing NLP processing pipelines](https://github.com/UMD-ARLIS/tika-document-ingest) and technical support from ARLIS staff.
 
 ## Tasks:
 
 ...
 
-| Task | Description | Accountable | Advisors |
+| Task | Description | Accountable | Manager |
 |---|---|---|---|
-| Data Collection | identify requirements for and develop web scraping capabilities to augment the AIID corpus (with AIID) | `mattyokan`, `James` | AIID |
-| NLP | identify requirements for and develop NLP extraction libraries | `SarahWelvaert`, `rachelngordon` | ARLIS |
-| Ontology Development | identify requirements for existing CSET Ontology and ATLAS framework (with MITRE) | `John`,`SarahWelvaert` | MITRE/ATLAS |
-| AIID Alignment | Identify user access, exploration, and interaction requirements (with AIID) | `James` | AIID |
+| name | descr. | `githubId`, | `  |
+
 
 ## Milestones:
 
 | Task | Description | Entrance | Exit | Date |
 |---|---|---|---|---|
-| [NLP: Extract Org Names from Docs](https://github.com/UMD-ARLIS/AIID_KnowledgeGraph/wiki/NLP:-Extract-Org-Names-from-Docs) | Extract affected organization names from Docs programmatically, compare against pre-labeled AIID corpus | AIID corpus, NLTK | Precision, Accuracy Metrics for extracted org names | --- |
-| Onto: Apply Subset of ATLAS onto to AIID | Impose subset of ATLAS ontology to AIID, query to see if we can't find the right organizations | AIID, NLTK, Atlas organization | Query demonstrating that we can discover the right AIID docus using AIID (not just CSET) | --- |
+|  |  |  |  | |
+
 
 ## References:
 1. [chinese-centric KG resources](https://github.com/shaoxiongji/knowledge-graphs)
