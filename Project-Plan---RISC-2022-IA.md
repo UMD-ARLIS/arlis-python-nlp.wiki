@@ -1,7 +1,10 @@
 # WIP
 ## Need
+### Needs for Knowledge Management
+With an increased wealth of public reports about world events in both news and social media, analysts who use reports to summarize trends for policymakers are challenged to absorb and reason over large swaths of reports in timely ways. To reduce this burden, there is an increased interest in knowledge management technologies to create explicitly structured representations of document data (e.g., [knowledge graphs](https://en.wikipedia.org/wiki/Knowledge_graph), [semantic web](https://en.wikipedia.org/wiki/Semantic_Web)); these allow data-driven inferences across documents, entities, objects, and properties nested within these structures. Beyond this, commonly curated and archived knowledge bases allow for interoperability across analysts and purposes. 
 
-As the IC/DoD continue to move to a more distributed, modernized digital environment for operations, they are adopting constructs that have accelerated software and platform development in the Tech sector. Namely, there is increasing adoption and reliance on permissive open-source dependencies in all aspects of the IC/DoD digital fabric (Client, Database, Data Services, Micro-Services/Workers, and Autonomy/AI). As such, the `software supply-chain`, of which open-source is a cornerstone, is now not just a issue of vendor selection and practice, but curation. The IC/DoD need technologies that 1) identify critical, essential open-source dependencies; 2) identify their risk posture; 3) provide decision-support for when to explore alternative (more austere) packages, or when to contribute to essential dependencies' 'trunk'.
+### Capability Gaps
+To realize effective, interoperable knowledge management, data these  As the IC/DoD continue to move to a more distributed, modernized digital environment for operations, they are adopting constructs that have accelerated software and platform development in the Tech sector. Namely, there is increasing adoption and reliance on permissive open-source dependencies in all aspects of the IC/DoD digital fabric (Client, Database, Data Services, Micro-Services/Workers, and Autonomy/AI). As such, the `software supply-chain`, of which open-source is a cornerstone, is now not just a issue of vendor selection and practice, but curation. The IC/DoD need technologies that 1) identify critical, essential open-source dependencies; 2) identify their risk posture; 3) provide decision-support for when to explore alternative (more austere) packages, or when to contribute to essential dependencies' 'trunk'.
 
 ## Objective
 
@@ -41,3 +44,7 @@ The output of this project will provide a different level of inference for IC/Do
 |---|---|---|---|---|
 | [NLP: Extract Org Names from Docs](https://github.com/UMD-ARLIS/AIID_KnowledgeGraph/wiki/NLP:-Extract-Org-Names-from-Docs) | Extract affected organization names from Docs programmatically, compare against pre-labeled AIID corpus | AIID corpus, NLTK | Precision, Accuracy Metrics for extracted org names | --- |
 | Onto: Apply Subset of ATLAS onto to AIID | Impose subset of ATLAS ontology to AIID, query to see if we can't find the right organizations | AIID, NLTK, Atlas organization | Query demonstrating that we can discover the right AIID docus using AIID (not just CSET) | --- |
+
+## References:
+1. [chinese-centric KG resources](https://github.com/shaoxiongji/knowledge-graphs)
+1. [general KG resources](https://github.com/sindresorhus/awesome#readme)
