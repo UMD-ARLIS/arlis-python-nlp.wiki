@@ -22,7 +22,7 @@ To realize effective, interoperable knowledge management, data needs be extracte
 1. 2022 ARLIS RISC interns will use existing utilities (e.g., [nltk](https://www.nltk.org/), [wordnet](https://wordnet.princeton.edu/))
 1. 2022 ARLIS RISC interns will work directly with AIID leadership to understand needs for knowledge management in the AI Incident Use-Case
 1. 2022 ARLIS RISC interns will have direct access to the AIID data through [public repositories](https://github.com/responsible-ai-collaborative/aiid)
-1. 2022 ARLIS RISC interns will have access to a working onology for Adversarial AI-related incidents (see [ATLAS](https://atlas.mitre.org/) w/ engagement from developers (MITRE) 
+1. 2022 ARLIS RISC interns will have access to a working taxonomy for [AI incidents](https://incidentdatabase.ai/taxonomy/cset) ontology for Adversarial AI-related incidents (see [ATLAS](https://atlas.mitre.org/) w/ engagement from developers (MITRE) 
 1. 2022 ARLIS RISC interns will have access to [existing NLP processing pipelines](https://github.com/UMD-ARLIS/tika-document-ingest) and technical support from ARLIS staff.
 
 ## Tasks:
@@ -44,3 +44,4 @@ To realize effective, interoperable knowledge management, data needs be extracte
 ## References:
 1. [chinese-centric KG resources](https://github.com/shaoxiongji/knowledge-graphs)
 1. [general KG resources](https://github.com/sindresorhus/awesome#readme)
+1. [organization extraction on AIID](https://github.com/UMD-ARLIS/AIID_KnowledgeGraph/tree/main/NLP-Extraction)
